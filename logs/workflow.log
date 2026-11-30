@@ -297,3 +297,4 @@ Run completed at: Mon Oct 19 10:24:34 UTC 2026
 2026-11-09 13:29:41 UTC | HTTP 200 | {"message":"Emails sent successfully","sent":14,"failed":0}
 2026-11-16 13:15:29 UTC | HTTP 200 | {"message":"Emails sent successfully","sent":14,"failed":0}
 2026-11-23 15:33:12 UTC | HTTP 200 | {"message":"Emails sent successfully","sent":14,"failed":0}
+2026-11-30 16:25:31 UTC | HTTP 504 | An error occurred with your deployment  FUNCTION_INVOCATION_TIMEOUT  sfo1::5tz4k-1796055920230-16186fa9aab9 
